@@ -108,4 +108,6 @@ public/             # optional images / assets
 
 ## License
 
-Use freely for client projects. Add your own license file if you redistribute the template.
+This project is released under the [MIT License](LICENSE).
+
+You may use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software for **any purpose**, including commercial client sites and forks of this template, subject to the conditions in `LICENSE` (mainly: keep the copyright notice and disclaimer included in copies or substantial portions of the software).

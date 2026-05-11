@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
 Copyright (c) 2026 kevin koontz
+=======
+Copyright (c) 2026 kkoontz
+>>>>>>> a2a27d6 (Document MIT license in README; add LICENSE and package.json license)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
